@@ -1,0 +1,94 @@
+# ------------------------------
+# OS / editor junk
+# ------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ------------------------------
+# Logs / temp files
+# ------------------------------
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+# ------------------------------
+# Local environment / machine-specific config
+# Keep example configs in the repo; ignore local runtime configs.
+# ------------------------------
+.env
+.env.*
+*.local
+!.env.example
+!*.env.example
+
+/disDedup/compose.paths.env
+/disDedup/config.yaml
+/tools/deduplication/config.yaml
+
+# ------------------------------
+# Python cache / virtualenv
+# ------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# ------------------------------
+# Go / build artifacts
+# ------------------------------
+*.test
+*.out
+.coverprofile
+coverage.out
+
+/build/
+/dist/
+/disDedup/bin/
+/disDedup/storage-node
+/tools/deduplication/dedup-system
+/build_fileInfo_fixed_from_dataset
+
+# ------------------------------
+# Runtime output produced by the dedup system
+# ------------------------------
+recipes/
+stats/
+global_meta.json
+
+# ------------------------------
+# Large datasets and experiment outputs
+# ------------------------------
+data/
+ref/
+fig/
+edge*/
+output/
+
+/disDedup/scripts/data/
+/disDedup/syntheticdata/
+/tools/deduplication/recipes/
+/tools/fsl/dataset/
+
+# ------------------------------
+# Vendored FSL tool: ignore generated build outputs, keep source files
+# ------------------------------
+/tools/fsl/fs-hasher-0.9.5/.deps/
+/tools/fsl/fs-hasher-0.9.5/*.o
+/tools/fsl/fs-hasher-0.9.5/*.a
+/tools/fsl/fs-hasher-0.9.5/config.log
+/tools/fsl/fs-hasher-0.9.5/config.status
+/tools/fsl/fs-hasher-0.9.5/fs-hasher
+/tools/fsl/fs-hasher-0.9.5/hf-anonymizer
+/tools/fsl/fs-hasher-0.9.5/hf-simdex
+/tools/fsl/fs-hasher-0.9.5/hf-stat
+/tools/fsl/fs-hasher-0.9.5/stamp-h1

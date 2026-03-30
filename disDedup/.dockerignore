@@ -1,0 +1,15 @@
+scripts/data
+.git
+bin/*
+!bin/manager
+!bin/storage-node
+scripts/*
+!scripts/network/
+!scripts/network/netem.sh
+!scripts/network/netem_manager.sh
+README.md
+examples
+compose.paths.env
+docker-compose.yml
+config.yaml
+dedup_code.sh
